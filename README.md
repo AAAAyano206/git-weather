@@ -5,6 +5,7 @@
 # 🌦 git-weather
 
 [![test](https://github.com/AAAAyano206/git-weather/actions/workflows/test.yml/badge.svg)](https://github.com/AAAAyano206/git-weather/actions/workflows/test.yml)
+[![release](https://img.shields.io/github/v/release/AAAAyano206/git-weather?label=release&color=ff69b4)](https://github.com/AAAAyano206/git-weather/releases)
 [![weather card](https://github.com/AAAAyano206/git-weather/actions/workflows/weather-card.yml/badge.svg)](https://github.com/AAAAyano206/git-weather/actions/workflows/weather-card.yml)
 
 > 把仓库的提交量翻译成天气日报。
