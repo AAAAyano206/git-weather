@@ -2,6 +2,8 @@
 
 from xml.sax.saxutils import escape as _esc
 
+from . import __version__
+
 WIDTH = 760
 HEIGHT = 420
 
@@ -220,7 +222,7 @@ def render(report):
     )
     parts.append(
         '<text x="714" y="408" text-anchor="end" font-family="monospace" font-size="11" '
-        'fill="#6d8dab">git-weather · %s</text>' % _esc(report["repo"])
+        'fill="#6d8dab">git-weather %s</text>' % __version__
     )
     parts.append("</g>")
     parts.append("</svg>")
