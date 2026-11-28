@@ -15,19 +15,19 @@
 <rect width="760" height="420" fill="url(#sky)"/>
 <circle cx="620" cy="70" r="150" fill="url(#sunset)"/>
 <circle cx="120" cy="360" r="120" fill="#ffffff" opacity="0.22"/>
-<g opacity="0.9"><ellipse cx="87.1" cy="216.1" rx="48.1" ry="37.0" fill="#ffffff" opacity="0.95"/><ellipse cx="150.0" cy="193.9" rx="55.5" ry="44.4" fill="#ffffff" opacity="0.95"/><ellipse cx="209.2" cy="219.8" rx="44.4" ry="33.3" fill="#ffffff" opacity="0.95"/><ellipse cx="150.0" cy="227.2" rx="81.4" ry="33.3" fill="#ffffff" opacity="0.95"/><line x1="101.9" y1="267.9" x2="87.1" y2="301.2" stroke="#4f9fe0" stroke-width="4" stroke-linecap="round" opacity="0.8"/><line x1="150.0" y1="267.9" x2="135.2" y2="301.2" stroke="#4f9fe0" stroke-width="4" stroke-linecap="round" opacity="0.8"/><line x1="198.1" y1="267.9" x2="183.3" y2="301.2" stroke="#4f9fe0" stroke-width="4" stroke-linecap="round" opacity="0.8"/></g>
+<g opacity="0.9"><ellipse cx="87.1" cy="216.1" rx="48.1" ry="37.0" fill="#dfe8f5" opacity="0.95"/><ellipse cx="150.0" cy="193.9" rx="55.5" ry="44.4" fill="#dfe8f5" opacity="0.95"/><ellipse cx="209.2" cy="219.8" rx="44.4" ry="33.3" fill="#dfe8f5" opacity="0.95"/><ellipse cx="150.0" cy="227.2" rx="81.4" ry="33.3" fill="#dfe8f5" opacity="0.95"/><path d="M138.9 256.8 L168.5 256.8 L151.8 293.8 L172.2 293.8 L135.2 345.6 L153.7 301.2 Z" fill="#f7b955"/></g>
 <text x="46" y="52" font-family="monospace, 'SF Mono', Menlo" font-size="12" letter-spacing="3" fill="#4a6b8f">git-weather</text>
 <text x="714" y="52" text-anchor="end" font-family="monospace, 'SF Mono', Menlo" font-size="12" letter-spacing="2" fill="#4a6b8f">2026-11-28 · 天气日报</text>
 <line x1="46" y1="66" x2="714" y2="66" stroke="#8fb3d6" stroke-opacity="0.45"/>
-<text x="330" y="150" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="66" font-weight="700" fill="#1d3b5c">23°C</text>
-<text x="332" y="192" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="24" fill="#2f6b9a">🌧️ 小雨</text>
-<text x="332" y="220" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" fill="#5d7f9e">键盘声像雨点</text>
+<text x="330" y="150" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="66" font-weight="700" fill="#1d3b5c">24°C</text>
+<text x="332" y="192" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="24" fill="#2f6b9a">⛈️ 雷暴</text>
+<text x="332" y="220" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" fill="#5d7f9e">今天是真的拼</text>
 <text x="332" y="266" font-family="monospace" font-size="10" letter-spacing="2" fill="#7f9cb8">湿度</text>
-<text x="332" y="288" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="600" fill="#25496d">12%</text>
+<text x="332" y="288" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="600" fill="#25496d">10%</text>
 <text x="428" y="266" font-family="monospace" font-size="10" letter-spacing="2" fill="#7f9cb8">风向</text>
 <text x="428" y="288" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="600" fill="#25496d">静风</text>
 <text x="524" y="266" font-family="monospace" font-size="10" letter-spacing="2" fill="#7f9cb8">今日提交</text>
-<text x="524" y="288" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="600" fill="#25496d">8 次</text>
+<text x="524" y="288" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="600" fill="#25496d">10 次</text>
 <text x="620" y="266" font-family="monospace" font-size="10" letter-spacing="2" fill="#7f9cb8">连续</text>
 <text x="620" y="288" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="600" fill="#25496d">1 天</text>
 <line x1="46" y1="318" x2="714" y2="318" stroke="#8fb3d6" stroke-opacity="0.4"/>
@@ -57,9 +57,9 @@
 <text x="568.5" y="384" text-anchor="middle" font-family="monospace" font-size="10" fill="#4a6b8f">0 次</text>
 <rect x="621.5" y="332" width="84" height="56" rx="12" fill="#ffffff" fill-opacity="0.72" stroke="#5d8fbf" stroke-opacity="0.25"/>
 <text x="663.5" y="350" text-anchor="middle" font-family="monospace" font-size="10" fill="#6d8dab">今天</text>
-<text x="663.5" y="372" text-anchor="middle" font-size="15">🌧️</text>
-<text x="663.5" y="384" text-anchor="middle" font-family="monospace" font-size="10" fill="#4a6b8f">8 次</text>
-<text x="46" y="408" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6d8dab">14 天里 8 次提交 · 每次落笔都是一阵风</text>
+<text x="663.5" y="372" text-anchor="middle" font-size="15">⛈️</text>
+<text x="663.5" y="384" text-anchor="middle" font-family="monospace" font-size="10" fill="#4a6b8f">10 次</text>
+<text x="46" y="408" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6d8dab">14 天里 10 次提交 · 每次落笔都是一阵风</text>
 <text x="714" y="408" text-anchor="end" font-family="monospace" font-size="11" fill="#6d8dab">git-weather 0.1.0</text>
 </g>
 </svg>
