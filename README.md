@@ -4,6 +4,9 @@
 
 # 🌦 git-weather
 
+[![test](https://github.com/AAAAyano206/git-weather/actions/workflows/test.yml/badge.svg)](https://github.com/AAAAyano206/git-weather/actions/workflows/test.yml)
+[![weather card](https://github.com/AAAAyano206/git-weather/actions/workflows/weather-card.yml/badge.svg)](https://github.com/AAAAyano206/git-weather/actions/workflows/weather-card.yml)
+
 > 把仓库的提交量翻译成天气日报。
 
 `git-weather` 读一个仓库的 git 日志，按天统计提交：今天提交多，天气就热闹一点；
