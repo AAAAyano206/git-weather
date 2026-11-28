@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img" aria-label="git-weather 天气卡片">
+<defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f7fbff"/>
+          <stop offset="0.55" stop-color="#dcebfb"/>
+          <stop offset="1" stop-color="#b9d6f2"/>
+        </linearGradient>
+        <linearGradient id="sunset" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#ffd27a" stop-opacity="0.55"/>
+          <stop offset="1" stop-color="#ff9a76" stop-opacity="0.25"/>
+        </linearGradient>
+        <clipPath id="card"><rect width="760" height="420" rx="22"/></clipPath>
+      </defs>
+<g clip-path="url(#card)">
+<rect width="760" height="420" fill="url(#sky)"/>
+<circle cx="620" cy="70" r="150" fill="url(#sunset)"/>
+<circle cx="120" cy="360" r="120" fill="#ffffff" opacity="0.22"/>
+<g opacity="0.9"><circle cx="101.9" cy="171.7" r="74.6" fill="#ffb347" opacity="0.18"/><circle cx="101.9" cy="171.7" r="48.1" fill="#ffb347"/><line x1="158.0" y1="171.7" x2="170.0" y2="171.7" stroke="#ffb347" stroke-width="4" stroke-linecap="round" opacity="0.75"/><line x1="141.6" y1="211.4" x2="150.1" y2="219.9" stroke="#ffb347" stroke-width="4" stroke-linecap="round" opacity="0.75"/><line x1="101.9" y1="227.8" x2="101.9" y2="239.8" stroke="#ffb347" stroke-width="4" stroke-linecap="round" opacity="0.75"/><line x1="62.2" y1="211.4" x2="53.7" y2="219.9" stroke="#ffb347" stroke-width="4" stroke-linecap="round" opacity="0.75"/><line x1="45.8" y1="171.7" x2="33.8" y2="171.7" stroke="#ffb347" stroke-width="4" stroke-linecap="round" opacity="0.75"/><line x1="62.2" y1="132.0" x2="53.7" y2="123.5" stroke="#ffb347" stroke-width="4" stroke-linecap="round" opacity="0.75"/><line x1="101.9" y1="115.6" x2="101.9" y2="103.6" stroke="#ffb347" stroke-width="4" stroke-linecap="round" opacity="0.75"/><line x1="141.6" y1="132.0" x2="150.1" y2="123.5" stroke="#ffb347" stroke-width="4" stroke-linecap="round" opacity="0.75"/><ellipse cx="101.9" cy="230.9" rx="48.1" ry="37.0" fill="#ffffff" opacity="0.95"/><ellipse cx="164.8" cy="208.7" rx="55.5" ry="44.4" fill="#ffffff" opacity="0.95"/><ellipse cx="224.0" cy="234.6" rx="44.4" ry="33.3" fill="#ffffff" opacity="0.95"/><ellipse cx="164.8" cy="242.0" rx="81.4" ry="33.3" fill="#ffffff" opacity="0.95"/></g>
+<text x="46" y="52" font-family="monospace, 'SF Mono', Menlo" font-size="12" letter-spacing="3" fill="#4a6b8f">git-weather</text>
+<text x="714" y="52" text-anchor="end" font-family="monospace, 'SF Mono', Menlo" font-size="12" letter-spacing="2" fill="#4a6b8f">2026-11-28 · 天气日报</text>
+<line x1="46" y1="66" x2="714" y2="66" stroke="#8fb3d6" stroke-opacity="0.45"/>
+<text x="330" y="150" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="66" font-weight="700" fill="#1d3b5c">23°C</text>
+<text x="332" y="192" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="24" fill="#2f6b9a">🌤️ 多云</text>
+<text x="332" y="220" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" fill="#5d7f9e">偶尔有提交飘过</text>
+<text x="332" y="266" font-family="monospace" font-size="10" letter-spacing="2" fill="#7f9cb8">湿度</text>
+<text x="332" y="288" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="600" fill="#25496d">0%</text>
+<text x="428" y="266" font-family="monospace" font-size="10" letter-spacing="2" fill="#7f9cb8">风向</text>
+<text x="428" y="288" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="600" fill="#25496d">顺风</text>
+<text x="524" y="266" font-family="monospace" font-size="10" letter-spacing="2" fill="#7f9cb8">今日提交</text>
+<text x="524" y="288" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="600" fill="#25496d">1 次</text>
+<text x="620" y="266" font-family="monospace" font-size="10" letter-spacing="2" fill="#7f9cb8">连续</text>
+<text x="620" y="288" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="17" font-weight="600" fill="#25496d">1 天</text>
+<line x1="46" y1="318" x2="714" y2="318" stroke="#8fb3d6" stroke-opacity="0.4"/>
+<rect x="51.5" y="332" width="84" height="56" rx="12" fill="#ffffff" fill-opacity="0.35" stroke="#5d8fbf" stroke-opacity="0.25"/>
+<text x="93.5" y="350" text-anchor="middle" font-family="monospace" font-size="10" fill="#6d8dab">周日</text>
+<text x="93.5" y="372" text-anchor="middle" font-size="15">☀️</text>
+<text x="93.5" y="384" text-anchor="middle" font-family="monospace" font-size="10" fill="#4a6b8f">0 次</text>
+<rect x="146.5" y="332" width="84" height="56" rx="12" fill="#ffffff" fill-opacity="0.35" stroke="#5d8fbf" stroke-opacity="0.25"/>
+<text x="188.5" y="350" text-anchor="middle" font-family="monospace" font-size="10" fill="#6d8dab">周一</text>
+<text x="188.5" y="372" text-anchor="middle" font-size="15">☀️</text>
+<text x="188.5" y="384" text-anchor="middle" font-family="monospace" font-size="10" fill="#4a6b8f">0 次</text>
+<rect x="241.5" y="332" width="84" height="56" rx="12" fill="#ffffff" fill-opacity="0.35" stroke="#5d8fbf" stroke-opacity="0.25"/>
+<text x="283.5" y="350" text-anchor="middle" font-family="monospace" font-size="10" fill="#6d8dab">周二</text>
+<text x="283.5" y="372" text-anchor="middle" font-size="15">☀️</text>
+<text x="283.5" y="384" text-anchor="middle" font-family="monospace" font-size="10" fill="#4a6b8f">0 次</text>
+<rect x="336.5" y="332" width="84" height="56" rx="12" fill="#ffffff" fill-opacity="0.35" stroke="#5d8fbf" stroke-opacity="0.25"/>
+<text x="378.5" y="350" text-anchor="middle" font-family="monospace" font-size="10" fill="#6d8dab">周三</text>
+<text x="378.5" y="372" text-anchor="middle" font-size="15">☀️</text>
+<text x="378.5" y="384" text-anchor="middle" font-family="monospace" font-size="10" fill="#4a6b8f">0 次</text>
+<rect x="431.5" y="332" width="84" height="56" rx="12" fill="#ffffff" fill-opacity="0.35" stroke="#5d8fbf" stroke-opacity="0.25"/>
+<text x="473.5" y="350" text-anchor="middle" font-family="monospace" font-size="10" fill="#6d8dab">周四</text>
+<text x="473.5" y="372" text-anchor="middle" font-size="15">☀️</text>
+<text x="473.5" y="384" text-anchor="middle" font-family="monospace" font-size="10" fill="#4a6b8f">0 次</text>
+<rect x="526.5" y="332" width="84" height="56" rx="12" fill="#ffffff" fill-opacity="0.35" stroke="#5d8fbf" stroke-opacity="0.25"/>
+<text x="568.5" y="350" text-anchor="middle" font-family="monospace" font-size="10" fill="#6d8dab">周五</text>
+<text x="568.5" y="372" text-anchor="middle" font-size="15">☀️</text>
+<text x="568.5" y="384" text-anchor="middle" font-family="monospace" font-size="10" fill="#4a6b8f">0 次</text>
+<rect x="621.5" y="332" width="84" height="56" rx="12" fill="#ffffff" fill-opacity="0.72" stroke="#5d8fbf" stroke-opacity="0.25"/>
+<text x="663.5" y="350" text-anchor="middle" font-family="monospace" font-size="10" fill="#6d8dab">今天</text>
+<text x="663.5" y="372" text-anchor="middle" font-size="15">🌤️</text>
+<text x="663.5" y="384" text-anchor="middle" font-family="monospace" font-size="10" fill="#4a6b8f">1 次</text>
+<text x="46" y="408" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6d8dab">14 天里 1 次提交 · 每次落笔都是一阵风</text>
+<text x="714" y="408" text-anchor="end" font-family="monospace" font-size="11" fill="#6d8dab">git-weather 0.1.0</text>
+</g>
+</svg>
