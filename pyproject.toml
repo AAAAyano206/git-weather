@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "git-weather"
+version = "0.1.0"
+description = "把仓库的提交量翻译成天气日报 🌦"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "ayano" }]
+keywords = ["git", "weather", "cli", "terminal", "fun"]
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/AAAAyano206/git-weather"
+Repository = "https://github.com/AAAAyano206/git-weather"
+
+[project.scripts]
+weather = "gitweather.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["gitweather"]

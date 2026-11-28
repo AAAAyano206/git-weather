@@ -1,0 +1,99 @@
+<p align="center">
+  <img src="weather.svg" alt="仓库今天的天气" width="760">
+</p>
+
+# 🌦 git-weather
+
+> 把仓库的提交量翻译成天气日报。
+
+`git-weather` 读一个仓库的 git 日志，按天统计提交：今天提交多，天气就热闹一点；
+再把增删行数变成气温、fix 比例变成湿度、主导的提交类型变成风向。终端能看，也能画成卡片。
+
+```
+🌦  git-weather · 2026-11-28 天气日报
+
+  ⛈ 雷暴   24°C   湿度 33%   侧风（修修补补）
+  今天是真的拼
+
+  今天 7 次提交 · +812 / -204 行 · 连续 3 天有提交
+  最近七天 19 次提交
+
+  近七天：
+    11-22 周一 ☀️ ✦················· 0
+    11-23 周二 🌤 ✦✦✦··············· 2
+    ...
+```
+
+## 天气对照表
+
+| 今天的提交数 | 天气 |
+| --- | --- |
+| 0 | ☀️ 晴 |
+| 1–2 | 🌤️ 多云 |
+| 3–5 | ☁️ 阴 |
+| 6–9 | 🌧️ 小雨 |
+| ≥10 | ⛈️ 雷暴 |
+
+- **气温**：18°C 起，按今天增删行数往上加，最多 +12°C。
+- **湿度**：最近七天里 `fix` 提交的占比。
+- **风向**：最近七天最常见的提交类型——feat 顺风、fix 侧风、docs 微风、test 阵风、refactor 回旋风、perf 疾风、chore 静风。
+
+## 安装
+
+```bash
+pipx install git-weather
+# 或者
+uv tool install git-weather
+```
+
+从源码：
+
+```bash
+git clone git@github.com:AAAAyano206/git-weather.git
+cd git-weather
+python -m venv .venv && . .venv/bin/activate
+pip install -e .
+```
+
+## 用法
+
+```bash
+weather                      # 今天的天气（默认命令）
+weather forecast --days 30   # 最近 30 天的逐日天气
+weather card                 # 生成 weather.svg
+weather card -o sky.svg
+weather json --pretty        # 机器可读的日报
+```
+
+| 参数 | 说明 |
+| --- | --- |
+| `--repo PATH` | 仓库路径（默认当前目录） |
+| `--days N` | 统计多少天（默认 14） |
+| `--no-color` | 不要颜色 |
+
+## 每天自动更新卡片
+
+`.github/workflows/weather-card.yml` 每天 08:00（北京时间）和 push 时重新画一张 `weather.svg`，
+有变化就由 bot 提交。晴天的时候卡片几乎不变，所以平时不会太吵。
+
+## 开发
+
+```
+gitweather/
+  git_utils.py  读 git log（sha、日期、标题、增删行数）
+  core.py       提交 → 天气 / 气温 / 湿度 / 风向
+  render.py     终端日报
+  card.py       SVG 天气卡片
+  cli.py        命令行
+tests/          pytest
+```
+
+```bash
+pip install -e .
+pip install pytest
+pytest -q
+```
+
+## License
+
+MIT
