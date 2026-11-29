@@ -5,10 +5,20 @@ import json
 import os
 import sys
 
-from . import __version__, card, core, git_utils, render
+from . import __version__, card, core, git_utils, remote, render
 
 
 def _report(args):
+    login = getattr(args, "github", None)
+    if login:
+        entries = remote.commits(
+            login,
+            days=args.days,
+            token=os.environ.get("GITHUB_TOKEN", ""),
+        )
+        report = core.build(entries, days=args.days)
+        report["repo"] = "%s（整个账号）" % login
+        return report
     entries = git_utils.log_entries(args.repo)
     report = core.build(entries, days=args.days)
     report["repo"] = git_utils.repo_name(args.repo)
@@ -44,12 +54,14 @@ def build_parser():
     common.add_argument("--repo", default=".", help="仓库路径（默认当前目录）")
     common.add_argument("--days", type=int, default=14, help="统计多少天（默认 14）")
     common.add_argument("--no-color", action="store_true", help="不要颜色")
+    common.add_argument("--github", metavar="LOGIN", help="统计整个 GitHub 账号的提交")
 
     # 子命令里同名参数不设默认值，免得把全局参数覆盖掉
     sub_common = argparse.ArgumentParser(add_help=False)
     sub_common.add_argument("--repo", default=argparse.SUPPRESS)
     sub_common.add_argument("--days", type=int, default=argparse.SUPPRESS)
     sub_common.add_argument("--no-color", action="store_true", default=argparse.SUPPRESS)
+    sub_common.add_argument("--github", default=argparse.SUPPRESS)
 
     parser = argparse.ArgumentParser(
         prog="weather",
@@ -83,7 +95,7 @@ def main(argv=None):
         args = parser.parse_args(["weather"] + list(argv or sys.argv[1:]))
     try:
         return args.func(args)
-    except git_utils.WeatherError as exc:
+    except (git_utils.WeatherError, remote.RemoteError) as exc:
         print("天气读不出来：%s" % exc, file=sys.stderr)
         return 2
 

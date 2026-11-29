@@ -75,6 +75,18 @@ weather json --pretty        # 机器可读的日报
 | `--days N` | 统计多少天（默认 14） |
 | `--no-color` | 不要颜色 |
 
+## 统计整个账号（可选）
+
+默认只看当前仓库。想让天气代表「最近写了多少代码」，加上 `--github`：
+
+```bash
+weather --github AAAAyano206 weather
+weather --github AAAAyano206 card -o weather.svg
+```
+
+会通过 GitHub API 拉取该账号最近 14 天的提交（公开仓库，按 `--days` 调整），
+配好 `GITHUB_TOKEN` 还能提高频率上限；没有 token 也能跑，只是请求额度低一些。
+
 ## 每天自动更新卡片
 
 `.github/workflows/weather-card.yml` 每天 08:00（北京时间）和 push 时重新画一张 `weather.svg`，

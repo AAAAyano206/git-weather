@@ -29,7 +29,9 @@ jobs:
       - name: Install
         run: pip install .
       - name: Draw today's weather
-        run: weather card -o weather.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: weather card -o weather.svg --github ${{ github.repository_owner }}
       - name: Commit if changed
         run: |
           if git diff --quiet -- weather.svg; then
